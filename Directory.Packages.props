@@ -1,0 +1,18 @@
+<Project>
+	<PropertyGroup>
+		<ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageVersion Include="Cadmus.Img.Parts" Version="$(Version)" />
+		<PackageVersion Include="Cadmus.Seed.Img.Parts" Version="$(Version)" />
+
+		<!-- External dependencies for all packages -->
+		<PackageVersion Include="Cadmus.Core" Version="18.2.1" />
+		<PackageVersion Include="Cadmus.Refs.Bricks" Version="18.2.1" />
+		<PackageVersion Include="Cadmus.Seed" Version="18.2.1" />
+		<PackageVersion Include="coverlet.collector" Version="10.1.1" />
+		<PackageVersion Include="Fusi.Microsoft.Extensions.Configuration.InMemoryJson" Version="6.0.1" />
+		<PackageVersion Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" Version="11.0.101" />
+		<PackageVersion Include="xunit.v3" Version="4.0.4" />
+	</ItemGroup>
+</Project>

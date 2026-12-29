@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="CHANGELOG.md" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="Pack.bat" />
+    <File Path="PushLocal.bat" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Cadmus.Img.Parts.Test/Cadmus.Img.Parts.Test.csproj" />
+  <Project Path="Cadmus.Img.Parts/Cadmus.Img.Parts.csproj" />
+  <Project Path="Cadmus.Seed.Img.Parts.Test/Cadmus.Seed.Img.Parts.Test.csproj" />
+  <Project Path="Cadmus.Seed.Img.Parts/Cadmus.Seed.Img.Parts.csproj" />
+</Solution>

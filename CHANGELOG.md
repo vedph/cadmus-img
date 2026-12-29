@@ -1,5 +1,13 @@
 # History
 
+## 6.0.1
+
+- 2026-12-29:
+  - updated packages.
+  - unified versions.
+  - NuGet trusted publishing.
+  - MTP test runner.
+
 ## 6.0.0
 
 - 2026-11-14: ⚠️ upgraded to .NET 11.
